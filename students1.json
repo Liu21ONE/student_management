@@ -1,0 +1,52 @@
+[
+  {
+    "name": "小李",
+    "age": "11",
+    "score": "88"
+  },
+  {
+    "name": "cxy",
+    "age": "21",
+    "score": "90"
+  },
+  {
+    "name": "xx",
+    "age": "20",
+    "score": "90"
+  },
+  {
+    "name": "vv",
+    "age": "10",
+    "score": "87"
+  },
+  {
+    "name": "lc",
+    "age": 43,
+    "score": "99"
+  },
+  {
+    "name": "ll",
+    "age": 30,
+    "score": 99.0
+  },
+  {
+    "name": "nn",
+    "age": 21,
+    "score": 80.5
+  },
+  {
+    "name": "ll'",
+    "age": 21,
+    "score": 99.0
+  },
+  {
+    "name": "cc",
+    "age": 20,
+    "score": 88.0
+  },
+  {
+    "name": "ll",
+    "age": 21,
+    "score": 89.0
+  }
+]
